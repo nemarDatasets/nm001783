@@ -1,0 +1,27 @@
+{
+  "Name": "Eeg Data For: \"Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface\"",
+  "BIDSVersion": "1.8.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Pinegger, Andreas",
+    "Hiebel, Hannah",
+    "Wriessnegger, Selina C.",
+    "M\u00fcller-Putz, Gernot R."
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/record/838542"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.838543",
+      "URL": "https://zenodo.org/record/838542",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release.",
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}

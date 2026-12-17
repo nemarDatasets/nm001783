@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+eeg0	EEG	µV	n/a	n/a	n/a	250.0	good	n/a
+eeg1	EEG	µV	n/a	n/a	n/a	250.0	good	n/a
+eeg2	EEG	µV	n/a	n/a	n/a	250.0	good	n/a
+eeg3	EEG	µV	n/a	n/a	n/a	250.0	good	n/a
+eeg4	EEG	µV	n/a	n/a	n/a	250.0	good	n/a
+eeg5	EEG	µV	n/a	n/a	n/a	250.0	good	n/a
