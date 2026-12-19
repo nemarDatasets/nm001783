@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eeg Data For: \"Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface\"",
-  "description": "EEG recordings from a P300 brain-computer interface (BCI) study on music composition by thought, converted to BIDS from a Zenodo release. The dataset contains data from 6 participants totaling approximately 3.2 hours of recording. It supports research on P300-based BCI applications for creative expression.",
+  "description": "EEG recordings from a P300 brain-computer interface (BCI) experiment used for music composition by thought. The BIDS-converted release contains 6 recordings from 6 participants, totaling about 3.2 hours. It is a conversion of the original Zenodo data release accompanying the study 'Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface'.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -13,18 +13,16 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "P300"
     },
     {
       "term": "event-related potentials"
@@ -68,5 +66,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "43c37c07de85b3522c52e2e59524a18611c68d992b62a365961ef1a02a81b2f2"
+  "source_hash": "6248dab1c20ccb816764de6541172ff77981395a7e2a40c036a346ce9f1a6dde"
 }
