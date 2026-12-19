@@ -8,4 +8,4 @@ Per the linked Zenodo release (DOI: 10.5281/zenodo.838543), this dataset contain
 
 
 ## Recording Condition (2026-12-19)
-All 6 recordings in this release are from the P300 brain-computer interface experiment in `10.5281/zenodo.838543` (not resting baseline).
+All 6 recordings in this release are from the P300 brain-computer interface experiment in `10.5281/zenodo.838543` (not P300 BCI baseline).
