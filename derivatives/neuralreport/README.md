@@ -4,8 +4,6 @@ Automated signal quality and feasibility summary for `Eeg Data For: "Composing O
 
 - **QC Status**: PASSED
 - **Modality**: EEG
-- **Tier**: light
-- **NeuralReport Mode**: route_study+validate_study
 - **Subjects Analyzed**: 6
 - **Recordings Loaded**: 6 / 6
 - **Total Recording Duration**: 3.2192 hours

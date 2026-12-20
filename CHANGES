@@ -1,3 +1,10 @@
-1.0.0 2026-12-19
+1.0.1	2026-12-20
+  - Corrected DataFile= in each sub-*_task-p300_eeg.vmrk from task-rest to task-p300 so it names the .eeg file present in the dataset.
+  - README: corrected task label to p300, stated the 6-participant / 6-recording / 6-channel / 250 Hz counts, added recording setup, event-marker statement, directory layout, scope, and ethics statement quoted from the paper.
+  - SourceDatasets, ReferencesAndLinks and EthicsApprovals now cite the version DOI 10.5281/zenodo.838543 and the paper DOI 10.1371/journal.pone.0181584; replaced the unsupported exemption statement.
+  - LICENSE rewritten to the official NEMAR CC-BY-4.0 text.
+  - derivatives/neuralreport/README.md: removed the internal Tier and NeuralReport Mode lines.
+
+1.0.0	2026-12-19
   - Relabeled task-rest to task-p300 across files, sidecars, and README.
   - Updated *_scans.tsv filename columns from task-rest to task-p300.
