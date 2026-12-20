@@ -2,11 +2,13 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eeg Data For: \"Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface\"",
-  "description": "EEG recordings from a P300 brain-computer interface (BCI) experiment used for music composition by thought. This BIDS conversion contains data from 6 participants, totaling about 3.2 hours of recording. It originates from a Zenodo data release accompanying the paper 'Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface'.",
+  "description": "EEG recordings from six participants using a six-electrode P300 brain-computer interface that presented a 6 × 6 matrix of letters and digits to control a music-composition interface. Data were recorded at 250 Hz with a wireless Mobita amplifier and converted to BIDS from the original Zenodo release. The dataset supports research on P300-based BCI spelling and creative applications of BCI.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Pinegger, Andreas": {},
+    "Pinegger, Andreas": {
+      "orcid": "0000-0002-9553-8094"
+    },
     "Hiebel, Hannah": {},
     "Wriessnegger, Selina C.": {},
     "Müller-Putz, Gernot R.": {}
@@ -46,6 +48,11 @@
       "identifier": "https://nemar.org/dataset/nm001783",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0181584",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -66,5 +73,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "81c6dd9242a20240005c50a32bf43347c13e00478ad26e5417ccc6e13e8b8d2e"
+  "methods_description": "EEG was recorded with a Mobita wireless biosignal amplifier (24-bit) from six scalp electrodes (Fz, Cz, Pz, PO7, PO8, Oz) placed according to the extended 10-20 system, sampled at 250 Hz. Participants counted flashes of a target symbol in a 6 × 6 matrix whose rows and columns flashed at random. The ground was a wrist band, and the reference was an internal average.",
+  "source_hash": "c2e786687c50656d3fb90ef0766884a38c6e53f64cae9f9ae1fc7069c46634d5"
 }
