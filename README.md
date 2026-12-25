@@ -10,6 +10,10 @@ This release contains:
 - **250 Hz** sampling rate (`SamplingFrequency` = 250.0 in every sidecar).
 - About **3.2 hours** of recording in total (NeuralReport QC: 3.2192 h).
 
+## Source
+
+Zenodo data release, version 1, DOI [10.5281/zenodo.838543](https://doi.org/10.5281/zenodo.838543), URL https://doi.org/10.5281/zenodo.838543. License: CC-BY-4.0.
+
 ## Experiment
 
 Participants wore the six-electrode EEG cap while a P300 BCI presented a 6 × 6 matrix of letters and digits. Rows and columns were flashed at random, and participants counted the flashes of the symbol they wanted to select. The P300 response to the attended symbol was used to control a music-composition interface. See the paper for the full protocol.
