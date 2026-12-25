@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eeg Data For: \"Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface\"",
-  "description": "EEG recordings from six participants using a six-electrode P300 brain-computer interface that presented a 6 × 6 matrix of letters and digits to control a music-composition interface. Data were recorded at 250 Hz with a wireless Mobita amplifier and converted to BIDS from the original Zenodo release. The dataset supports research on P300-based BCI spelling and creative applications of BCI.",
+  "description": "EEG recordings from six participants using a six-electrode P300 brain-computer interface that presented a 6 x 6 matrix of letters and digits to control a music-composition interface. Data were recorded at 250 Hz with a wireless Mobita amplifier and converted to BIDS from the original Zenodo release. The dataset supports research on P300-based BCI applications for creative expression.",
+  "methods_description": "EEG was recorded with a Mobita wireless biosignal amplifier (24-bit) at 250 Hz from six scalp electrodes (Fz, Cz, Pz, PO7, PO8, Oz) placed according to the extended 10-20 system. Participants counted flashes of the target symbol in a P300 speller matrix while rows and columns flashed at random. The amplifier used an internal average reference and the ground was a wrist band.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,11 +24,12 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "event-related potentials"
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
     },
     {
       "term": "music composition"
@@ -73,6 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "EEG was recorded with a Mobita wireless biosignal amplifier (24-bit) from six scalp electrodes (Fz, Cz, Pz, PO7, PO8, Oz) placed according to the extended 10-20 system, sampled at 250 Hz. Participants counted flashes of a target symbol in a 6 × 6 matrix whose rows and columns flashed at random. The ground was a wrist band, and the reference was an internal average.",
-  "source_hash": "c2e786687c50656d3fb90ef0766884a38c6e53f64cae9f9ae1fc7069c46634d5"
+  "source_hash": "33672a62c91de5ff0aeec0856bf87c9c0ddbb1f29cc5292477dcbcde8f48796d"
 }
