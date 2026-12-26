@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Data for: \"Composing only by thought: novel application of the P300 brain-computer interface\"",
-  "description": "Raw EEG recordings from 18 participants who used a P300 brain-computer interface to spell words and compose music. Six EEG channels were recorded at 250 Hz across three tasks: copy-spelling, copy-composing and free-composing. The recordings total about 16 hours and are converted to BIDS in BrainVision format.",
-  "methods_description": "EEG was recorded with a Mobita amplifier from Fz, Cz, Pz, PO7, PO8 and Oz at 250 Hz, with an average reference formed from the used electrodes. Rows and columns of a symbol matrix flashed at random while participants attended to the target symbol. The tasks were copy-spelling, copy-composing a melody in MuseScore, and free composing for up to 30 minutes.",
+  "description": "Raw EEG recordings from 18 participants who composed music using a P300 brain-computer interface. Each participant completed three tasks: copy-spelling, copy-composing in MuseScore, and free composing. Six EEG channels (Fz, Cz, Pz, PO7, PO8, Oz) were recorded at 250 Hz, totalling about 16 hours across 54 recordings. The data are converted to BIDS from the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Mobita amplifier (Twente Medical Systems International) from Fz, Cz, Pz, PO7, PO8 and Oz at 250 Hz, using an average reference formed from the electrodes and a tap-water-soaked wrist band as ground. Rows and columns of a symbol matrix flashed at random while participants attended to the target symbol. The only filtering was the amplifier's integrated anti-aliasing filter. The source GDF files were converted to BrainVision format without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,6 +32,9 @@
     },
     {
       "term": "event-related potentials"
+    },
+    {
+      "term": "copy spelling"
     }
   ],
   "related_identifiers": [
@@ -62,7 +65,7 @@
     "eeg"
   ],
   "sizes": [
-    "401 MB (68 files)"
+    "335 MB (55 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "92c79894b7424ce24d26e0d2116bbc3db4324c3baff7c5e7ebaf35213249d806"
+  "source_hash": "773883352df6698028953217221397e638e15e15a62063d5b15038d04aa7cee5"
 }
