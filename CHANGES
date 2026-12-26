@@ -1,3 +1,6 @@
+1.1.1	2026-12-26
+  - README: replaced the range-based reasoning for the microvolt unit with the measured sample step, which matches the resolution in the amplifier's user manual. Signal files are unchanged.
+
 1.1.0	2026-12-26
   - Converted all 54 recordings of the Zenodo record: 18 participants, each with copy-spelling, copy-composing and free-composing. Earlier versions held only the free-composing recordings of sub-01 to sub-06, under the label task-p300; those labels still refer to the same people.
   - Replaced task-p300 with task-copyspelling, task-copycomposing and task-freecomposing.

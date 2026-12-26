@@ -64,7 +64,8 @@ derivatives/neuralreport/                   automated quality report
 ## Conversion notes
 
 - Signals were not filtered, re-referenced or resampled. Channels keep their large DC offsets.
-- The source files name every channel `eeg` and give no physical unit. Names follow the channel order in the depositors' information sheet. Values are read as microvolts, inferred from the stated range of -250000 to 250000.
+- The source files name every channel `eeg` and give no physical unit. Names follow the channel order in the depositors' information sheet.
+- Neither the record nor the paper states the unit of the signal values. They are labelled microvolts because of the amplifier's step size: in all 54 recordings the samples change in steps of 0.02441, and the Mobita resolves 24.414 nV per bit (0.024414 µV) according to its [user manual](https://www.biopac.com/wp-content/uploads/Doc85.pdf). Sample values are stored exactly as in the source files, rounded to 32-bit float.
 - 47 of the 54 recordings end in missing samples (NaN) in all channels, at most 239 samples (under 1 second). They are kept as in the source.
 - Recording dates and participant codes in the source headers were not carried over.
 
