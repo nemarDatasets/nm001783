@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001783-blue)](https://doi.org/10.82901/nemar.nm001783)
+
 # EEG Data for: "Composing only by thought: novel application of the P300 brain-computer interface"
 
 BIDS conversion of raw EEG from a study in which people composed music with a P300 brain-computer interface (BCI). The data come from the Zenodo record [10.5281/zenodo.838543](https://doi.org/10.5281/zenodo.838543) and are described in Pinegger et al. (2017), *PLOS ONE*, [10.1371/journal.pone.0181584](https://doi.org/10.1371/journal.pone.0181584).
