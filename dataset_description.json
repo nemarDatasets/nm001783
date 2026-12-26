@@ -1,7 +1,7 @@
 {
-  "Name": "Eeg Data For: \"Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface\"",
+  "Name": "EEG Data for: \"Composing only by thought: novel application of the P300 brain-computer interface\"",
   "BIDSVersion": "1.8.0",
-  "Version": "1.0.1",
+  "Version": "1.1.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [

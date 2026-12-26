@@ -1,0 +1,25 @@
+{
+  "TaskName": "copycomposing",
+  "TaskDescription": "Copy-composing task: participants reproduced a given melody in music composing software using a P300 stimulation matrix.",
+  "Manufacturer": "Twente Medical Systems International B.V.",
+  "ManufacturersModelName": "Mobita",
+  "SamplingFrequency": 250,
+  "PowerLineFrequency": 50,
+  "HardwareFilters": {
+    "Integrated anti-aliasing filter": {
+      "Cutoff": "0.2 x sampling frequency"
+    }
+  },
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 1309.0,
+  "EEGReference": "average of all used electrodes, formed internally by the amplifier",
+  "EEGGround": "tap water soaked conductive wrist band",
+  "EEGPlacementScheme": "extended international 10-20 system",
+  "EEGChannelCount": 6,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

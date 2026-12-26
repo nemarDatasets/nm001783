@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "Event onset from the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration; n/a where the source file stores none",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event category derived from the depositors' event-code table",
+    "Levels": {
+      "row_flash": "Row of the P300 matrix flashed (codes 1 to 6)",
+      "column_flash": "Column of the P300 matrix flashed (codes 7 to 13 in the depositors' table)",
+      "trial_start": "Start of trial (code 768)",
+      "classified_element": "Matrix element returned by the classifier (code minus 16384; top left = 1)",
+      "undocumented": "Code present in the source file but absent from the depositors' event-code table"
+    }
+  },
+  "value": {
+    "Description": "Original event code stored in the source GDF file"
+  },
+  "sample": {
+    "Description": "Event onset in samples, counted from 0"
+  }
+}

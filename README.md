@@ -1,65 +1,63 @@
-# Eeg Data For: "Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface"
+# EEG Data for: "Composing only by thought: novel application of the P300 brain-computer interface"
 
-BIDS conversion of the Zenodo data release [10.5281/zenodo.838543](https://doi.org/10.5281/zenodo.838543) (EEG, task p300). The recordings come from the P300 brain-computer-interface (BCI) experiment described in Pinegger et al. (2017), *PLOS ONE*, [10.1371/journal.pone.0181584](https://doi.org/10.1371/journal.pone.0181584). License: CC-BY-4.0.
+BIDS conversion of raw EEG from a study in which people composed music with a P300 brain-computer interface (BCI). The data come from the Zenodo record [10.5281/zenodo.838543](https://doi.org/10.5281/zenodo.838543) and are described in Pinegger et al. (2017), *PLOS ONE*, [10.1371/journal.pone.0181584](https://doi.org/10.1371/journal.pone.0181584).
 
-This release contains:
-
-- **6 participants** (`sub-01` to `sub-06`), listed in `participants.tsv`.
-- **6 BrainVision EEG recordings**, one per participant, all with task label `p300`.
-- **6 channels per recording**, all EEG (`EEGChannelCount` = 6; no EOG, ECG, EMG, or trigger channels).
-- **250 Hz** sampling rate (`SamplingFrequency` = 250.0 in every sidecar).
-- About **3.2 hours** of recording in total (NeuralReport QC: 3.2192 h).
+- 18 participants (`sub-01` to `sub-18`)
+- 54 recordings: three tasks per participant, one recording each
+- 6 EEG channels at 250 Hz
+- 16.26 hours in total: 1.35 h copy-spelling, 6.61 h copy-composing, 8.30 h free-composing
 
 ## Source
 
-Zenodo data release, version 1, DOI [10.5281/zenodo.838543](https://doi.org/10.5281/zenodo.838543), URL https://doi.org/10.5281/zenodo.838543. License: CC-BY-4.0.
+Zenodo record, DOI [10.5281/zenodo.838543](https://doi.org/10.5281/zenodo.838543), URL https://doi.org/10.5281/zenodo.838543, license CC-BY-4.0. All 54 GDF recordings in the record were converted to BrainVision format. The record's PDF information sheet is not included; its channel list and event codes are given below.
 
-## Experiment
+## Participants
 
-Participants wore the six-electrode EEG cap while a P300 BCI presented a 6 × 6 matrix of letters and digits. Rows and columns were flashed at random, and participants counted the flashes of the symbol they wanted to select. The P300 response to the attended symbol was used to control a music-composition interface. See the paper for the full protocol.
+The paper reports 17 healthy non-professional musicians and one professional composer. The record gives no age or sex per participant, so `participants.tsv` lists labels only.
 
-## Recording setup
+## Tasks
 
-Per Pinegger et al. (2017), EEG was recorded with a Mobita wireless biosignal amplifier (Twente Medical Systems International; 24-bit resolution). Six scalp electrodes were placed according to the extended international 10–20 system at fronto-central, central, parietal, and occipital sites: Fz, Cz, Pz, PO7, PO8, and Oz. The amplifier forms an internal average reference from the electrodes in use, so no separate reference electrode was recorded (`EEGReference` = n/a). The ground was a wrist band.
+| Label | Condition |
+|---|---|
+| `task-copyspelling` | Participants spelled given words by selecting letters from the P300 matrix. |
+| `task-copycomposing` | Participants reproduced a given melody in the music composing software MuseScore. |
+| `task-freecomposing` | Participants composed their own melody, for at most 30 minutes. |
 
-The channel names in `*_channels.tsv` are the generic labels `eeg0` to `eeg5`. The files do not map these labels to the electrode sites above, so that mapping is not given here.
+Rows and columns of a symbol matrix flashed at random while the participant attended to the symbol to be selected.
+
+## Recording
+
+EEG was recorded with a Mobita amplifier (Twente Medical Systems International B.V.) from Fz, Cz, Pz, PO7, PO8 and Oz. The amplifier forms an average reference from the used electrodes, and the ground was a tap water soaked wrist band. The depositors report no filtering except the integrated anti-aliasing filter (0.2 x sampling frequency).
 
 ## Events
 
-This release has **no `events.tsv`**. The BrainVision marker files (`*_eeg.vmrk`) contain no marker entries (`Mk` lines), so stimulus and event timing are not available in this conversion. Each `.vmrk` file points at its own `.eeg` data file.
+Events are in the `*_events.tsv` files and repeated as markers in the `.vmrk` files. The `value` column holds the original code; `trial_type` follows the depositors' table:
 
-## Directory layout
+| Code | `trial_type` | Meaning |
+|---|---|---|
+| 1 to 6 | `row_flash` | Row of the P300 matrix flashed |
+| 7 to 13 | `column_flash` | Column of the P300 matrix flashed |
+| 768 | `trial_start` | Start of trial |
+| 16385 to 16420 | `classified_element` | Matrix element returned by the classifier (code minus 16384; top left = 1) |
+| 0 and 32768 | `undocumented` | In the source files but not in the depositors' table |
 
-```
-README.md
-CHANGES
-LICENSE
-dataset_description.json
-participants.tsv
-participants.json
-sub-01/ ... sub-06/
-    sub-XX_scans.tsv                    recording list (filename, acquisition time)
-    eeg/
-        sub-XX_task-p300_eeg.vhdr       BrainVision header
-        sub-XX_task-p300_eeg.vmrk       BrainVision marker file (no markers, see Events)
-        sub-XX_task-p300_eeg.eeg        binary EEG data
-        sub-XX_task-p300_eeg.json       EEG sidecar (sampling rate, channel count, reference)
-        sub-XX_task-p300_channels.tsv   channel list (eeg0 to eeg5)
-derivatives/neuralreport/               automated QC report (derivative, not raw data)
-```
+The source files store no event durations. They also do not mark which flashes contained the attended symbol.
 
-## Scope
+## Conversion notes
 
-The Zenodo record ships 18 participant archives (P1 to P17 and PC). This release converts **6 participants**; the other archives are not included here.
+- Signals were not filtered, re-referenced or resampled. Channels keep their large DC offsets.
+- The source files name every channel `eeg` and give no physical unit. Names follow the channel order in the depositors' information sheet. Values are read as microvolts, inferred from the stated range of -250000 to 250000.
+- 47 of the 54 recordings end in missing samples (NaN) in all channels, at most 239 samples (under 1 second). They are kept as in the source.
+- Recording dates and participant codes in the source headers were not carried over.
 
-## Derivatives
+## Quality report
 
-`derivatives/neuralreport/` contains an automated signal-quality and feasibility report generated by NeuralReport 0.1.0. It is a derived product, not raw data. It reports 6 of 6 recordings loaded, 250 Hz, 6 channels per recording, and no bad channels.
+`derivatives/neuralreport/` holds an automated signal quality report on these recordings.
 
 ## Ethics
 
-The study was approved by the Ethic Committee of the Medical University of Graz, Austria. They gave written, informed consent before the experiment (Pinegger et al., 2017).
+From Pinegger et al. (2017): "They gave written, informed consent before the experiment. The study was approved by the Ethic Committee of the Medical University of Graz, Austria."
 
 ## License and citation
 
-Released under CC-BY-4.0 (see `LICENSE`). Please cite the original data release, DOI [10.5281/zenodo.838543](https://doi.org/10.5281/zenodo.838543), and the paper, DOI [10.1371/journal.pone.0181584](https://doi.org/10.1371/journal.pone.0181584).
+CC-BY-4.0 (see `LICENSE`). Please cite the Zenodo record and the paper linked above.

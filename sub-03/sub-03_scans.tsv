@@ -1,2 +1,4 @@
 filename	acq_time
-eeg/sub-03_task-p300_eeg.vhdr	n/a
+eeg/sub-03_task-copyspelling_eeg.vhdr	n/a
+eeg/sub-03_task-copycomposing_eeg.vhdr	n/a
+eeg/sub-03_task-freecomposing_eeg.vhdr	n/a

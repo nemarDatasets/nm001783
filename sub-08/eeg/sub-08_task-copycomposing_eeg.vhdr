@@ -1,0 +1,21 @@
+Brain Vision Data Exchange Header File Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-08_task-copycomposing_eeg.eeg
+MarkerFile=sub-08_task-copycomposing_eeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=6
+SamplingInterval=4000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=Fz,,1,µV
+Ch2=Cz,,1,µV
+Ch3=Pz,,1,µV
+Ch4=PO7,,1,µV
+Ch5=PO8,,1,µV
+Ch6=Oz,,1,µV

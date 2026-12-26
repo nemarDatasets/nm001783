@@ -1,0 +1,7 @@
+name	type	units	sampling_frequency
+Fz	EEG	µV	250
+Cz	EEG	µV	250
+Pz	EEG	µV	250
+PO7	EEG	µV	250
+PO8	EEG	µV	250
+Oz	EEG	µV	250

@@ -1,3 +1,13 @@
+1.1.0	2026-12-26
+  - Converted all 54 recordings of the Zenodo record: 18 participants, each with copy-spelling, copy-composing and free-composing. Earlier versions held only the free-composing recordings of sub-01 to sub-06, under the label task-p300; those labels still refer to the same people.
+  - Replaced task-p300 with task-copyspelling, task-copycomposing and task-freecomposing.
+  - Corrected signal amplitudes, which were too large by a factor of one million in earlier versions.
+  - Corrected the BrainVision headers, which named data files that did not exist.
+  - Named the channels Fz, Cz, Pz, PO7, PO8 and Oz from the depositors' information sheet.
+  - Added events.tsv files and BrainVision markers from the event tables of the source files.
+  - Added amplifier, reference, ground and hardware filter details to the EEG sidecars.
+  - Restored the exact Zenodo record title and rewrote the README to match the files.
+
 1.0.1	2026-12-20
   - Corrected DataFile= in each sub-*_task-p300_eeg.vmrk from task-rest to task-p300 so it names the .eeg file present in the dataset.
   - README: corrected task label to p300, stated the 6-participant / 6-recording / 6-channel / 250 Hz counts, added recording setup, event-marker statement, directory layout, scope, and ethics statement quoted from the paper.
