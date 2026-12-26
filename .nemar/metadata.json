@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Data for: \"Composing only by thought: novel application of the P300 brain-computer interface\"",
-  "description": "EEG recordings from 18 participants who used a P300 brain-computer interface to spell words and to compose music in MuseScore. Each participant completed three tasks (copy-spelling, copy-composing, free-composing), giving 54 recordings of 6 EEG channels sampled at 250 Hz, about 16.26 hours in total. The data are a BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a Mobita amplifier (Twente Medical Systems International) from Fz, Cz, Pz, PO7, PO8 and Oz at 250 Hz, with an average reference formed from the used electrodes and a wrist-band ground. Rows and columns of a symbol matrix flashed at random while participants attended to the target symbol. Only the amplifier's integrated anti-aliasing filter was applied, and the original GDF files were converted to BrainVision format.",
+  "description": "Raw EEG recordings from 18 participants who used a P300 brain-computer interface to spell words and compose music. Six EEG channels were recorded at 250 Hz across three tasks: copy-spelling, copy-composing and free-composing. The recordings total about 16 hours and are converted to BIDS in BrainVision format.",
+  "methods_description": "EEG was recorded with a Mobita amplifier from Fz, Cz, Pz, PO7, PO8 and Oz at 250 Hz, with an average reference formed from the used electrodes. Rows and columns of a symbol matrix flashed at random while participants attended to the target symbol. The tasks were copy-spelling, copy-composing a melody in MuseScore, and free composing for up to 30 minutes.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,6 @@
     },
     {
       "term": "event-related potentials"
-    },
-    {
-      "term": "assistive technology"
     }
   ],
   "related_identifiers": [
@@ -77,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ccab4a1d576fd3986992d75482d6d21488c869370a6ba3b9f1dc65b69d45184f"
+  "source_hash": "92c79894b7424ce24d26e0d2116bbc3db4324c3baff7c5e7ebaf35213249d806"
 }
