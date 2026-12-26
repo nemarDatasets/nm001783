@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Eeg Data For: \"Composing Only By Thought: Novel Application Of The P300 Brain-Computer Interface\"",
-  "description": "EEG recordings from six participants using a six-electrode P300 brain-computer interface that presented a 6 x 6 matrix of letters and digits to control a music-composition interface. Data were recorded at 250 Hz with a wireless Mobita amplifier and converted to BIDS from the original Zenodo release. The dataset supports research on P300-based BCI applications for creative expression.",
-  "methods_description": "EEG was recorded with a Mobita wireless biosignal amplifier (24-bit) at 250 Hz from six scalp electrodes (Fz, Cz, Pz, PO7, PO8, Oz) placed according to the extended 10-20 system. Participants counted flashes of the target symbol in a P300 speller matrix while rows and columns flashed at random. The amplifier used an internal average reference and the ground was a wrist band.",
+  "title": "EEG Data for: \"Composing only by thought: novel application of the P300 brain-computer interface\"",
+  "description": "EEG recordings from 18 participants who used a P300 brain-computer interface to spell words and to compose music in MuseScore. Each participant completed three tasks (copy-spelling, copy-composing, free-composing), giving 54 recordings of 6 EEG channels sampled at 250 Hz, about 16.26 hours in total. The data are a BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Mobita amplifier (Twente Medical Systems International) from Fz, Cz, Pz, PO7, PO8 and Oz at 250 Hz, with an average reference formed from the used electrodes and a wrist-band ground. Rows and columns of a symbol matrix flashed at random while participants attended to the target symbol. Only the amplifier's integrated anti-aliasing filter was applied, and the original GDF files were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,15 +24,17 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
+      "term": "music composition"
     },
     {
-      "term": "music composition"
+      "term": "event-related potentials"
+    },
+    {
+      "term": "assistive technology"
     }
   ],
   "related_identifiers": [
@@ -63,7 +65,7 @@
     "eeg"
   ],
   "sizes": [
-    "66.43 MB (14 files)"
+    "401 MB (68 files)"
   ],
   "formats": [
     ".eeg",
@@ -75,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "33672a62c91de5ff0aeec0856bf87c9c0ddbb1f29cc5292477dcbcde8f48796d"
+  "source_hash": "ccab4a1d576fd3986992d75482d6d21488c869370a6ba3b9f1dc65b69d45184f"
 }
