@@ -43,6 +43,24 @@ Events are in the `*_events.tsv` files and repeated as markers in the `.vmrk` fi
 
 The source files store no event durations. They also do not mark which flashes contained the attended symbol.
 
+## File layout
+
+```
+dataset_description.json, README.md, CHANGES, LICENSE
+participants.tsv, participants.json
+task-<label>_events.json                    column descriptions for the events files
+sub-<01-18>/
+    sub-XX_scans.tsv                        list of the participant's recordings
+    eeg/
+        sub-XX_task-<label>_eeg.vhdr        BrainVision header
+        sub-XX_task-<label>_eeg.vmrk        BrainVision markers
+        sub-XX_task-<label>_eeg.eeg         signal data (32-bit float, microvolts)
+        sub-XX_task-<label>_eeg.json        recording details
+        sub-XX_task-<label>_channels.tsv    channel list
+        sub-XX_task-<label>_events.tsv      event table
+derivatives/neuralreport/                   automated quality report
+```
+
 ## Conversion notes
 
 - Signals were not filtered, re-referenced or resampled. Channels keep their large DC offsets.
